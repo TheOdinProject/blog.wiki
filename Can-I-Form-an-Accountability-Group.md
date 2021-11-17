@@ -1,0 +1,3 @@
+We do not recommend forming accountability groups because our entire Discord server is a large accountability group. We know that you have the best intentions, but we have seen people try to form groups and they always end up losing momentum because people move through our curriculum at difference paces. 
+
+Instead, we encourage you to get involved in our Discord community because no matter where you are at in the curriculum, there is always people ahead of you that can help you. As you progress through the curriculum, we encourage you to help others too! It will strengthen your own understanding and help you learn how to read other people's code.

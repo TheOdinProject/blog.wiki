@@ -1,1 +1,0 @@
-Our entire Discord server is a large accountability group. We've made it a habit to all share what we are working on or recently accomplished here. And we all help each other in all the channels regularly.
