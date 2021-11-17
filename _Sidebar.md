@@ -1,10 +1,14 @@
+**FAQ**
+
+* [Why we do not support Windows](https://github.com/TheOdinProject/blog/wiki/Why-We-Do-Not-Support-Windows)
+* [How long does Odin take?](https://github.com/TheOdinProject/blog/wiki/How-Long-Does-Odin-Take)
+* [Which path should I take?](https://github.com/TheOdinProject/blog/wiki/Which-Path-Should-I-Take)
+* [Should I take notes?](https://github.com/TheOdinProject/blog/wiki/Taking-Notes)
+* [Can I form an accountability group?](https://github.com/TheOdinProject/blog/wiki/Can-I-Form-an-Accountability-Group)
+
 **Popular Posts**
 
-* [Advice for Beginners](https://github.com/TheOdinProject/blog/wiki/Advice-for-Beginners)
-* [Taking Notes](https://github.com/TheOdinProject/blog/wiki/Taking-Notes)
-* [How Long Does Odin Take?](https://github.com/TheOdinProject/blog/wiki/How-Long-Does-Odin-Take)
-* [The Language Doesn't Matter](https://github.com/TheOdinProject/blog/wiki/The-Language-Doesn't-Matter)
-* [Accountability Group](https://github.com/TheOdinProject/blog/wiki/Accountability-Group)
+* [Run Your Code Frequently](https://github.com/TheOdinProject/blog/wiki/Run-Your-Code-Frequently)
 * [Motivation Is Worthless](https://github.com/TheOdinProject/blog/wiki/Motivation-is-Worthless)
 * [Is Shorter Code Better?](https://github.com/TheOdinProject/blog/wiki/Is-shorter-code-better)
 * [Problem with Video Tutorials](https://github.com/TheOdinProject/blog/wiki/Problem-with-Video-Tutorials)
