@@ -16,3 +16,4 @@
 * [Using Multiple Resources](https://github.com/TheOdinProject/blog/wiki/Using-Multiple-Resources)
 * [Comparing College to TOP](https://github.com/TheOdinProject/blog/wiki/Comparing-College-to-TOP)
 * [Trick to Learn Shortcuts](https://github.com/TheOdinProject/blog/wiki/Trick-to-Learn-Shortcuts)
+* [How to Help Others Solve Coding Problems](https://github.com/TheOdinProject/blog/wiki/How-to-Help-Others-Solve-Coding-Problems)
