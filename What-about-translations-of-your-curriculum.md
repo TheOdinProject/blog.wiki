@@ -15,5 +15,4 @@ Though, you may do this:
 * Take the content and modify it according to the license, this means you can translate TOP, but you must keep it free and never make money from the content.
 * Fork the site, rebrand, and host a translated version on your own domain, though the translated texts must continue to be free 
 
-Please review our curriculum's license for more details
-https://github.com/TheOdinProject/curriculum/blob/main/license.md
+Please review our curriculum's [license](https://github.com/TheOdinProject/curriculum/blob/main/license.md) for more details
