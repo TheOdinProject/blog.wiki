@@ -6,6 +6,7 @@
 * [Should I take notes?](https://github.com/TheOdinProject/blog/wiki/Should-I-Take-Notes)
 * [Can I form an accountability group?](https://github.com/TheOdinProject/blog/wiki/Can-I-Form-an-Accountability-Group)
 * [Is shorter code better?](https://github.com/TheOdinProject/blog/wiki/Is-shorter-code-better)
+* [What about translations of your curriculum?](https://github.com/TheOdinProject/blog/wiki/What-about-translations-of-your-curriculum%3F)
 
 **Popular Posts**
 
