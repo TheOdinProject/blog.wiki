@@ -7,7 +7,6 @@
 1. Linux isn't that difficult to learn if you are most people with a standard system
 1. Ruby and Rails has issues with Windows, and people switching tracks would find themselves in deep trouble trying to go down that rabbit hole
 1. git, and other tools, were written for Linux first, using them on Windows is sub-par, especially for beginners trying to navigate the technical world
-1. ~~WSL2 just isn't quite there, there are issues with tooling and paths~~ Now a supported installation method!
 1. We support Windows users with VBox, as it's the closest thing we can get to letting people use Windows, and most people don't have trouble with it
 1. Translating directions to Mac is a lot easier than Windows because Mac is a Unix-based system.
 1. Setting up Linux is FAR easier than learning to program. Having beginners attempt to navigate the differences with Windows is more difficult than teaching them a bit of Linux
